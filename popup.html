@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>OverlayShare</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <div>
+          <h1>OverlayShare</h1>
+          <p class="muted">Shared overlay across all tabs.</p>
+        </div>
+        <button id="toggle-visible" class="primary">Show</button>
+      </div>
+
+      <div class="section">
+        <label for="stroke-color">Line Color</label>
+        <div class="input-row">
+          <input id="stroke-color" type="color" value="#3b82f6" />
+          <span class="chip" id="stroke-color-value">#3B82F6</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <label for="stroke-width">Line Width</label>
+        <div class="range">
+          <input id="stroke-width" type="range" min="1" max="24" value="3" />
+          <span class="chip" id="stroke-width-value">3</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <label for="point-color">Point Color</label>
+        <div class="input-row">
+          <input id="point-color" type="color" value="#f8fafc" />
+          <span class="chip" id="point-color-value">#F8FAFC</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <label for="point-size">Point Size</label>
+        <div class="range">
+          <input id="point-size" type="range" min="2" max="16" value="5" />
+          <span class="chip" id="point-size-value">5</span>
+        </div>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
